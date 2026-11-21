@@ -1,6 +1,8 @@
+# Vercel Hosting Link [https://movie-find-amber.vercel.app/]
+
 # MovieFind
 
-A movie search app built with React, Vite, and Tailwind CSS, using the [OMDb API](https://www.omdbapi.com/) for data. It lets you search for movies and shows, save favorites, and switch between light and dark themes. 
+A movie search app built with React, Vite, and Tailwind CSS, using the [OMDb API](https://www.omdbapi.com/) for data. It lets you search for movies and shows, save favorites, and switch between light and dark themes.
 
 This repo is the **starter code for the Tailwind CSS chapter capstone project**. The app's functionality (search, favoriting, tab switching) is already fully built. What's missing is the visual design: a brand, a navbar, a footer, and a fully responsive layout. See the lesson introduction video for further instructions.
 
