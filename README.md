@@ -1,25 +1,58 @@
-# Vercel Hosting Link [https://movie-find-amber.vercel.app/]
-
 # MovieFind
 
-A movie search app built with React, Vite, and Tailwind CSS, using the [OMDb API](https://www.omdbapi.com/) for data. It lets you search for movies and shows, save favorites, and switch between light and dark themes.
+MovieFind is a responsive movie and television search interface powered by the [OMDb API](https://www.omdbapi.com/). It supports debounced searching, local favorites, loading/error states, and light/dark themes.
 
-This repo is the **starter code for the Tailwind CSS chapter capstone project**. The app's functionality (search, favoriting, tab switching) is already fully built. What's missing is the visual design: a brand, a navbar, a footer, and a fully responsive layout. See the lesson introduction video for further instructions.
+**Live site:** [MovieFind](https://movie-find-amber.vercel.app/)
+
+## Project Overview & Screenshot/GIF
+
+Search by title, browse matching results, mark titles as favorites, and switch between all results and saved favorites. Favorites and the selected theme persist in browser local storage.
+
+<!-- Screenshot/GIF placeholder: Add an image or GIF here in a future update. -->
+
+## Tech Stack
+
+- **Framework:** React 19
+- **Build tool:** Vite 8
+- **Styling:** Tailwind CSS 4
+- **API:** OMDb
+- **TypeScript:** Not used
+- **Node.js:** 20.19+ or 22.12+
+
+## Prerequisites
+
+- Node.js 20.19+ or 22.12+
+- npm
+- Internet access for OMDb API requests
 
 ## Getting Started
 
-Clone the repo and install dependencies:
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/lawsonguilbeau/movie-find.git
+   cd movie-find
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Open the URL printed by Vite, usually `http://localhost:5173`.
+
+## Available Scripts
 
 ```bash
-git clone https://github.com/SimplifiedOrg/tailwind-movie-search-app.git
-cd tailwind-movie-search-app
-npm install
 npm run dev
+npm run build
+npm run preview
+npm run lint
 ```
-
-## Scripts
-
-- `npm run dev` — start the dev server
-- `npm run build` — build for production
-- `npm run preview` — preview the production build
-- `npm run lint` — run ESLint
