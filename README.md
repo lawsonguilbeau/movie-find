@@ -4,9 +4,11 @@ MovieFind is a responsive movie and television search interface powered by the [
 
 **Live site:** [MovieFind](https://movie-find-amber.vercel.app/)
 
-## Project Overview & Screenshot/GIF
+## Project Overview & Screenshot
 
 Search by title, browse matching results, mark titles as favorites, and switch between all results and saved favorites. Favorites and the selected theme persist in browser local storage.
+
+<img width="1884" height="886" alt="movies" src="https://github.com/user-attachments/assets/859b731f-0064-4670-a5b6-ae0fcb58ff34" />
 
 <!-- Screenshot/GIF placeholder: Add an image or GIF here in a future update. -->
 
